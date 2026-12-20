@@ -411,3 +411,5 @@ main { flex: 1; }
   .project-info .btn { align-self: stretch; }
 }
 .diploma-frame { border: 1px solid var(--border); background: #fff; }
+.exp-list a { color: var(--purple); font-weight: 500; text-decoration: underline; text-decoration-color: var(--purple-soft); text-underline-offset: 3px; }
+.exp-list a:hover { text-decoration-color: var(--purple); }
